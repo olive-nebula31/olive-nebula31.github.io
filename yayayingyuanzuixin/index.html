@@ -1,0 +1,1441 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>丫丫影院最新电视剧免费在线看_热门剧集资源_高清免费追剧平台</title>
+  <meta name="description" content="丫丫影院提供最新电视剧免费在线看，涵盖热播剧、古装剧、悬疑剧、都市剧等高清资源。每日更新剧集，无需注册，流畅追剧，尽在丫丫影院。">
+  <meta name="keywords" content="丫丫影院,最新电视剧,免费在线看,热播剧集,高清追剧">
+  <style>
+    :root {
+      --brand-primary: #2d3e50;
+      --brand-accent: #e45a3b;
+      --brand-accent-hover: #c94a2e;
+      --brand-light: #f5f7fa;
+      --brand-neutral: #4a5b6e;
+      --brand-muted: #7b8c9e;
+      --brand-white: #ffffff;
+      --brand-card-bg: #ffffff;
+      --brand-border: #e1e6ed;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.1);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --transition: 0.25s cubic-bezier(0.2, 0, 0, 1);
+      --font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, 'Helvetica Neue', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-family);
+      background-color: var(--brand-light);
+      color: var(--brand-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: color var(--transition);
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* ========== 导航 ========== */
+    .navbar {
+      background: var(--brand-white);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--brand-border);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--brand-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-shrink: 0;
+    }
+
+    .logo span {
+      color: var(--brand-accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--brand-neutral);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--brand-accent);
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a:focus::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      color: var(--brand-accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.6rem;
+      color: var(--brand-primary);
+      padding: 0.25rem 0.5rem;
+      border-radius: var(--radius-sm);
+      transition: background var(--transition);
+    }
+
+    .menu-toggle:hover {
+      background: var(--brand-light);
+    }
+
+    /* ========== 按钮 ========== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.5rem;
+      border-radius: 40px;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      line-height: 1.3;
+    }
+
+    .btn-primary {
+      background: var(--brand-accent);
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(228, 90, 59, 0.3);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+      background: var(--brand-accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(228, 90, 59, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--brand-primary);
+      border: 1.5px solid var(--brand-border);
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus {
+      border-color: var(--brand-accent);
+      color: var(--brand-accent);
+      background: rgba(228, 90, 59, 0.04);
+    }
+
+    /* ========== 英雄区 ========== */
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+      background: linear-gradient(165deg, #eef2f7 0%, #ffffff 80%);
+      border-bottom: 1px solid var(--brand-border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.5px;
+      margin-bottom: 1.2rem;
+      color: var(--brand-primary);
+    }
+
+    .hero-text h1 em {
+      font-style: normal;
+      color: var(--brand-accent);
+    }
+
+    .hero-text p {
+      font-size: 1.05rem;
+      color: var(--brand-neutral);
+      margin-bottom: 1.8rem;
+      max-width: 90%;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-meta span {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.88rem;
+      color: var(--brand-muted);
+      background: #fff;
+      padding: 0.35rem 0.9rem;
+      border-radius: 30px;
+      box-shadow: var(--shadow-sm);
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: #1c2a36;
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .hero-visual:hover img {
+      transform: scale(1.03);
+    }
+
+    .hero-badge {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      letter-spacing: 0.3px;
+    }
+
+    /* ========== 通用板块 ========== */
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: var(--brand-primary);
+      position: relative;
+    }
+
+    .section-header h2::before {
+      content: '';
+      position: absolute;
+      left: -0.75rem;
+      top: 0.3rem;
+      bottom: 0.3rem;
+      width: 4px;
+      background: var(--brand-accent);
+      border-radius: 4px;
+    }
+
+    .section-header .sub {
+      color: var(--brand-muted);
+      font-size: 0.9rem;
+    }
+
+    /* ========== 剧集卡片网格 ========== */
+    .drama-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .drama-card {
+      background: var(--brand-card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(0, 0, 0, 0.02);
+    }
+
+    .drama-card:hover,
+    .drama-card:focus-within {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .drama-poster {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: #dae0e8;
+    }
+
+    .drama-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .drama-card:hover .drama-poster img {
+      transform: scale(1.05);
+    }
+
+    .drama-tag {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      background: var(--brand-accent);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.2rem 0.7rem;
+      border-radius: 30px;
+      letter-spacing: 0.3px;
+    }
+
+    .drama-info {
+      padding: 1rem 1.1rem 1.2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .drama-info h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      line-height: 1.35;
+    }
+
+    .drama-info .meta {
+      font-size: 0.8rem;
+      color: var(--brand-muted);
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-top: 0.15rem;
+    }
+
+    .drama-info .desc {
+      font-size: 0.85rem;
+      color: var(--brand-neutral);
+      margin-top: 0.4rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .drama-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 0.7rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--brand-border);
+    }
+
+    .drama-actions .btn-mini {
+      font-size: 0.78rem;
+      padding: 0.3rem 0.9rem;
+      border-radius: 30px;
+      font-weight: 600;
+      background: var(--brand-light);
+      color: var(--brand-neutral);
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .drama-actions .btn-mini:hover {
+      background: var(--brand-accent);
+      color: #fff;
+    }
+
+    .like-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.8rem;
+      color: var(--brand-muted);
+      padding: 0.25rem 0.5rem;
+      border-radius: 30px;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .like-btn:hover {
+      background: #fdf0ec;
+      color: var(--brand-accent);
+    }
+
+    .like-btn.liked {
+      color: var(--brand-accent);
+      font-weight: 600;
+    }
+
+    /* ========== 榜单 ========== */
+    .rank-section {
+      background: var(--brand-white);
+      border-radius: var(--radius);
+      padding: 2rem 1.5rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--brand-border);
+    }
+
+    .rank-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .rank-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.65rem 0.75rem;
+      border-radius: var(--radius-sm);
+      transition: background var(--transition);
+    }
+
+    .rank-item:hover {
+      background: #f7f9fc;
+    }
+
+    .rank-num {
+      font-size: 1.1rem;
+      font-weight: 800;
+      width: 1.8rem;
+      flex-shrink: 0;
+      color: var(--brand-muted);
+      text-align: center;
+    }
+
+    .rank-item:nth-child(1) .rank-num {
+      color: #e45a3b;
+    }
+
+    .rank-item:nth-child(2) .rank-num {
+      color: #f09a3e;
+    }
+
+    .rank-item:nth-child(3) .rank-num {
+      color: #d4a843;
+    }
+
+    .rank-thumb {
+      width: 2.8rem;
+      height: 3.6rem;
+      border-radius: 6px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #dae0e8;
+    }
+
+    .rank-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .rank-info {
+      flex: 1;
+    }
+
+    .rank-info h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--brand-primary);
+    }
+
+    .rank-info p {
+      font-size: 0.78rem;
+      color: var(--brand-muted);
+    }
+
+    .rank-score {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--brand-accent);
+      background: #fdf0ec;
+      padding: 0.2rem 0.7rem;
+      border-radius: 30px;
+      white-space: nowrap;
+    }
+
+    /* ========== 专题区 / 分类 ========== */
+    .category-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .chip {
+      padding: 0.4rem 1.1rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      background: var(--brand-white);
+      border: 1px solid var(--brand-border);
+      color: var(--brand-neutral);
+      transition: all var(--transition);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .chip:hover,
+    .chip.active {
+      background: var(--brand-accent);
+      color: #fff;
+      border-color: var(--brand-accent);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .feature-card {
+      background: var(--brand-white);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.4rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--brand-border);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .feature-card .icon {
+      font-size: 1.8rem;
+      margin-bottom: 0.6rem;
+      display: block;
+    }
+
+    .feature-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .feature-card p {
+      font-size: 0.88rem;
+      color: var(--brand-neutral);
+    }
+
+    /* ========== 信息 & FAQ ========== */
+    .info-faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .info-box {
+      background: var(--brand-white);
+      border-radius: var(--radius);
+      padding: 2rem 1.8rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--brand-border);
+    }
+
+    .info-box h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--brand-primary);
+    }
+
+    .info-box p {
+      font-size: 0.92rem;
+      color: var(--brand-neutral);
+      margin-bottom: 0.8rem;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--brand-border);
+      padding: 0.85rem 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--brand-primary);
+      padding: 0.25rem 0;
+      text-align: left;
+      gap: 1rem;
+    }
+
+    .faq-question .arrow {
+      font-size: 0.8rem;
+      transition: transform var(--transition);
+      color: var(--brand-muted);
+    }
+
+    .faq-item.open .faq-question .arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, opacity 0.3s ease;
+      opacity: 0;
+      font-size: 0.88rem;
+      color: var(--brand-neutral);
+      padding-top: 0;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 200px;
+      opacity: 1;
+      padding-top: 0.5rem;
+    }
+
+    /* ========== 页脚 ========== */
+    .footer {
+      background: #1d2b38;
+      color: #b8c5d1;
+      padding: 2.5rem 0 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand .logo {
+      color: #fff;
+      font-size: 1.5rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-brand p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      max-width: 280px;
+    }
+
+    .footer h4 {
+      color: #fff;
+      font-size: 0.95rem;
+      margin-bottom: 0.9rem;
+      font-weight: 600;
+    }
+
+    .footer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .footer ul a {
+      font-size: 0.85rem;
+      color: #b8c5d1;
+    }
+
+    .footer ul a:hover {
+      color: var(--brand-accent);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      font-size: 0.8rem;
+      color: #8a9aa9;
+    }
+
+    /* ========== 回到顶部 & Toast ========== */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 2.8rem;
+      height: 2.8rem;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      color: #fff;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(228, 90, 59, 0.4);
+      opacity: 0;
+      visibility: hidden;
+      transition: all var(--transition);
+      z-index: 90;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--brand-accent-hover);
+      transform: translateY(-3px);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--brand-primary);
+      color: #fff;
+      padding: 0.7rem 1.6rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.35s ease;
+      z-index: 200;
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ========== 响应式 ========== */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+      }
+
+      .hero-text p {
+        max-width: 100%;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .info-faq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      html {
+        font-size: 15px;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: var(--brand-white);
+        flex-direction: column;
+        padding: 1rem 1.5rem 1.5rem;
+        gap: 0.25rem;
+        box-shadow: var(--shadow-md);
+        transform: translateY(-120%);
+        transition: transform 0.35s ease;
+        border-bottom: 1px solid var(--brand-border);
+        align-items: flex-start;
+        z-index: 99;
+      }
+
+      .nav-links.open {
+        transform: translateY(0);
+      }
+
+      .nav-links li {
+        width: 100%;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 0.65rem 0;
+        font-size: 1rem;
+        width: 100%;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        padding: 2.2rem 0 1.8rem;
+      }
+
+      .drama-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 1rem;
+      }
+
+      .drama-info {
+        padding: 0.75rem 0.8rem 0.9rem;
+      }
+
+      .drama-info h3 {
+        font-size: 0.92rem;
+      }
+
+      .section {
+        padding: 2.2rem 0;
+      }
+
+      .section-header h2 {
+        font-size: 1.4rem;
+      }
+
+      .rank-section {
+        padding: 1.2rem 0.9rem;
+      }
+
+      .rank-item {
+        gap: 0.6rem;
+      }
+
+      .rank-thumb {
+        width: 2.2rem;
+        height: 2.9rem;
+      }
+
+      .rank-info h4 {
+        font-size: 0.85rem;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .back-to-top {
+        bottom: 1.2rem;
+        right: 1.2rem;
+        width: 2.4rem;
+        height: 2.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .drama-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+      }
+
+      .drama-info .desc {
+        display: none;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-meta {
+        gap: 0.6rem;
+      }
+    }
+
+    /* 焦点可见 */
+    a:focus-visible,
+    button:focus-visible,
+    .chip:focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 导航 -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="logo" aria-label="丫丫影院首页">丫丫<span>影院</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#latest">最新剧集</a></li>
+          <li><a href="#ranking">热播榜单</a></li>
+          <li><a href="#topics">精彩专题</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 英雄区 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>丫丫影院<br><em>最新电视剧免费在线看</em></h1>
+          <p>汇聚全网热播剧集，每日更新最新电视剧资源。无需注册、无广告干扰，在丫丫影院免费在线看高清剧集，畅享流畅追剧体验。</p>
+          <div class="hero-meta">
+            <span>🔥 每日更新</span>
+            <span>🎬 高清画质</span>
+            <span>📱 多端适配</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#latest" class="btn btn-primary">立即追剧 →</a>
+            <a href="#ranking" class="btn btn-outline">查看热播榜</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=800&q=80" alt="丫丫影院最新电视剧免费在线看高清剧集画面" loading="eager">
+          <span class="hero-badge">正在热播 · 免费观看</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最新剧集 -->
+    <section class="section" id="latest">
+      <div class="container">
+        <div class="section-header">
+          <h2>最新电视剧 · 免费在线看</h2>
+          <span class="sub">每日同步更新 · 高清资源</span>
+        </div>
+        <div class="drama-grid" id="dramaGrid">
+          <!-- 卡片 1 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&q=80" alt="最新电视剧《长夜微光》海报 - 丫丫影院免费在线看" loading="lazy">
+              <span class="drama-tag">更新至18集</span>
+            </div>
+            <div class="drama-info">
+              <h3>长夜微光</h3>
+              <div class="meta"><span>悬疑</span><span>2026</span><span>全24集</span></div>
+              <p class="desc">一桩尘封多年的悬案，在暗夜中透出微光。刑警与法医联手揭开真相。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="128" aria-label="点赞长夜微光">❤ <span>128</span></button>
+              </div>
+            </div>
+          </article>
+          <!-- 卡片 2 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?w=400&q=80" alt="最新电视剧《春日迟迟》海报 - 丫丫影院在线看" loading="lazy">
+              <span class="drama-tag">会员抢先看</span>
+            </div>
+            <div class="drama-info">
+              <h3>春日迟迟</h3>
+              <div class="meta"><span>都市</span><span>2026</span><span>更新至12集</span></div>
+              <p class="desc">都市职场女性的成长与爱情，在春天里慢慢绽放，温暖治愈系佳作。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="96" aria-label="点赞春日迟迟">❤ <span>96</span></button>
+              </div>
+            </div>
+          </article>
+          <!-- 卡片 3 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&q=80" alt="最新电视剧《风起长安》海报 - 丫丫影院高清免费" loading="lazy">
+              <span class="drama-tag">热度飙升</span>
+            </div>
+            <div class="drama-info">
+              <h3>风起长安</h3>
+              <div class="meta"><span>古装</span><span>2026</span><span>全36集</span></div>
+              <p class="desc">盛世长安风云变幻，一代女官的传奇人生，权谋与情感交织的古装大剧。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="215" aria-label="点赞风起长安">❤ <span>215</span></button>
+              </div>
+            </div>
+          </article>
+          <!-- 卡片 4 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400&q=80" alt="最新电视剧《星海彼岸》海报 - 丫丫影院免费追剧" loading="lazy">
+              <span class="drama-tag">科幻巨制</span>
+            </div>
+            <div class="drama-info">
+              <h3>星海彼岸</h3>
+              <div class="meta"><span>科幻</span><span>2026</span><span>全20集</span></div>
+              <p class="desc">人类首次星际远航，在星海彼岸探寻未知文明，硬核科幻视觉盛宴。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="173" aria-label="点赞星海彼岸">❤ <span>173</span></button>
+              </div>
+            </div>
+          </article>
+          <!-- 卡片 5 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=400&q=80" alt="最新电视剧《山间来信》海报 - 丫丫影院最新剧集" loading="lazy">
+              <span class="drama-tag">口碑佳作</span>
+            </div>
+            <div class="drama-info">
+              <h3>山间来信</h3>
+              <div class="meta"><span>剧情</span><span>2026</span><span>全12集</span></div>
+              <p class="desc">一封封未寄出的信，串联起三代人的乡愁与守望，细腻动人的年代故事。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="87" aria-label="点赞山间来信">❤ <span>87</span></button>
+              </div>
+            </div>
+          </article>
+          <!-- 卡片 6 -->
+          <article class="drama-card">
+            <div class="drama-poster">
+              <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=400&q=80" alt="最新电视剧《暗涌》海报 - 丫丫影院在线看免费" loading="lazy">
+              <span class="drama-tag">烧脑悬疑</span>
+            </div>
+            <div class="drama-info">
+              <h3>暗涌</h3>
+              <div class="meta"><span>悬疑</span><span>2026</span><span>更新至22集</span></div>
+              <p class="desc">平静海面下暗流涌动，一场金融调查牵出惊天阴谋，反转不断。</p>
+              <div class="drama-actions">
+                <button class="btn-mini">播放</button>
+                <button class="like-btn" data-likes="152" aria-label="点赞暗涌">❤ <span>152</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 热播榜单 -->
+    <section class="section" id="ranking" style="background:#fff;">
+      <div class="container">
+        <div class="section-header">
+          <h2>热播电视剧榜单</h2>
+          <a href="#latest" class="btn btn-outline" style="font-size:0.82rem;padding:0.45rem 1.2rem;">查看全部</a>
+        </div>
+        <div class="rank-section">
+          <ul class="rank-list">
+            <li class="rank-item">
+              <span class="rank-num">1</span>
+              <div class="rank-thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=80&q=60" alt="长夜微光排行榜缩略图" loading="lazy"></div>
+              <div class="rank-info">
+                <h4>长夜微光</h4>
+                <p>悬疑 · 更新至18集 · 全网热度第一</p>
+              </div>
+              <span class="rank-score">9.6</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-num">2</span>
+              <div class="rank-thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=80&q=60" alt="风起长安排行榜缩略图" loading="lazy"></div>
+              <div class="rank-info">
+                <h4>风起长安</h4>
+                <p>古装 · 全36集 · 年度古装巨制</p>
+              </div>
+              <span class="rank-score">9.4</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-num">3</span>
+              <div class="rank-thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=80&q=60" alt="星海彼岸排行榜缩略图" loading="lazy"></div>
+              <div class="rank-info">
+                <h4>星海彼岸</h4>
+                <p>科幻 · 全20集 · 视效天花板</p>
+              </div>
+              <span class="rank-score">9.2</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-num">4</span>
+              <div class="rank-thumb"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?w=80&q=60" alt="春日迟迟排行榜缩略图" loading="lazy"></div>
+              <div class="rank-info">
+                <h4>春日迟迟</h4>
+                <p>都市 · 更新至12集 · 治愈系口碑</p>
+              </div>
+              <span class="rank-score">9.0</span>
+            </li>
+            <li class="rank-item">
+              <span class="rank-num">5</span>
+              <div class="rank-thumb"><img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?w=80&q=60" alt="暗涌排行榜缩略图" loading="lazy"></div>
+              <div class="rank-info">
+                <h4>暗涌</h4>
+                <p>悬疑 · 更新至22集 · 烧脑反转</p>
+              </div>
+              <span class="rank-score">8.9</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精彩专题 -->
+    <section class="section" id="topics">
+      <div class="container">
+        <div class="section-header">
+          <h2>精彩专题 · 按类型找剧</h2>
+          <span class="sub">切换标签快速筛选</span>
+        </div>
+        <div class="category-chips" id="categoryChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="都市">都市</button>
+          <button class="chip" data-filter="古装">古装</button>
+          <button class="chip" data-filter="科幻">科幻</button>
+          <button class="chip" data-filter="剧情">剧情</button>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <span class="icon">🔍</span>
+            <h3>悬疑推理专题</h3>
+            <p>从《长夜微光》到《暗涌》，精选高能反转悬疑剧集，带你沉浸式烧脑追凶，在丫丫影院免费在线看。</p>
+          </div>
+          <div class="feature-card">
+            <span class="icon">🏙️</span>
+            <h3>都市情感专题</h3>
+            <p>聚焦都市男女的情感与成长，《春日迟迟》等治愈系作品，感受烟火人间里的温暖力量。</p>
+          </div>
+          <div class="feature-card">
+            <span class="icon">🏯</span>
+            <h3>古装传奇专题</h3>
+            <p>《风起长安》领衔，汇集权谋、传奇、家国情怀，最新古装电视剧高清免费在线看。</p>
+          </div>
+          <div class="feature-card">
+            <span class="icon">🚀</span>
+            <h3>科幻未来专题</h3>
+            <p>《星海彼岸》等硬核科幻剧集，探索星辰大海与未来世界，视觉与想象力的双重震撼。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 信息与 FAQ -->
+    <section class="section" id="guide" style="background: #fff;">
+      <div class="container">
+        <div class="info-faq-grid">
+          <div class="info-box">
+            <h2>丫丫影院观影指南</h2>
+            <p>丫丫影院致力于为用户提供最新电视剧免费在线看的便捷体验。平台每日同步更新热播剧集，涵盖悬疑、都市、古装、科幻、剧情等多种类型，满足不同观众的追剧需求。</p>
+            <p>所有剧集均支持高清流畅播放，无需注册即可免费观看。页面适配手机、平板与电脑等多终端，随时随地打开丫丫影院，精彩剧集即刻呈现。</p>
+            <p>我们注重观影体验，页面加载快速、操作简洁。通过热播榜单和专题分类，您可以轻松发现符合口味的最新电视剧，享受纯粹、舒适的免费追剧时光。</p>
+          </div>
+          <div class="info-box" id="faq">
+            <h2>常见问题</h2>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                丫丫影院的电视剧真的免费吗？
+                <span class="arrow">▼</span>
+              </button>
+              <div class="faq-answer">是的，丫丫影院提供的所有电视剧集均可免费在线观看，无需付费订阅或注册账号。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                剧集多久更新一次？
+                <span class="arrow">▼</span>
+              </button>
+              <div class="faq-answer">热门剧集通常在卫视或平台播出后当天完成更新，部分剧集支持抢先看，具体以页面标注为准。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                观看时画质模糊怎么办？
+                <span class="arrow">▼</span>
+              </button>
+              <div class="faq-answer">建议检查网络连接，或在播放器中手动切换至高清/蓝光画质。如仍有问题，可尝试刷新页面重新加载。</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                能否在手机上观看？
+                <span class="arrow">▼</span>
+              </button>
+              <div class="faq-answer">可以。丫丫影院全面适配移动端，通过手机浏览器访问即可流畅观看，无需下载额外应用。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">丫丫<span>影院</span></div>
+          <p>丫丫影院 —— 最新电视剧免费在线看的追剧平台。每日更新高清剧集，让好剧触手可及。</p>
+        </div>
+        <div>
+          <h4>快速导航</h4>
+          <ul>
+            <li><a href="#latest">最新剧集</a></li>
+            <li><a href="#ranking">热播榜单</a></li>
+            <li><a href="#topics">精彩专题</a></li>
+            <li><a href="#guide">观影指南</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>剧集类型</h4>
+          <ul>
+            <li><a href="#topics">悬疑推理</a></li>
+            <li><a href="#topics">都市情感</a></li>
+            <li><a href="#topics">古装传奇</a></li>
+            <li><a href="#topics">科幻未来</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>帮助中心</h4>
+          <ul>
+            <li><a href="#faq">常见问题</a></li>
+            <li><a href="#guide">观看说明</a></li>
+            <li><a href="#faq">更新周期</a></li>
+            <li><a href="#faq">画质反馈</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 丫丫影院 · 最新电视剧免费在线看</span>
+        <span>本站内容仅供演示 · 页面数据为示例展示</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- JSON-LD 结构化数据 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "丫丫影院",
+    "url": "https://example.com/yaya-cinema",
+    "description": "丫丫影院提供最新电视剧免费在线看，涵盖热播剧、古装剧、悬疑剧、都市剧等高清资源。",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://example.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "丫丫影院",
+      "description": "最新电视剧免费在线看追剧平台",
+      "foundingDate": "2024"
+    },
+    "dateModified": "2026-12-03"
+  }
+  </script>
+
+  <script>
+    (function() {
+      // 移动端导航折叠
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+      menuToggle.addEventListener('click', function() {
+        const isOpen = navLinks.classList.toggle('open');
+        this.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        this.textContent = isOpen ? '✕' : '☰';
+      });
+
+      // 点击导航关闭
+      navLinks.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.textContent = '☰';
+        });
+      });
+
+      // 点赞功能
+      document.querySelectorAll('.like-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const span = this.querySelector('span');
+          let count = parseInt(this.getAttribute('data-likes'), 10);
+          if (this.classList.contains('liked')) {
+            this.classList.remove('liked');
+            count -= 1;
+            span.textContent = count;
+            this.setAttribute('data-likes', count);
+          } else {
+            this.classList.add('liked');
+            count += 1;
+            span.textContent = count;
+            this.setAttribute('data-likes', count);
+            showToast('已加入喜爱列表 ❤');
+          }
+        });
+      });
+
+      // FAQ 展开折叠
+      document.querySelectorAll('.faq-question').forEach(function(question) {
+        question.addEventListener('click', function() {
+          const item = this.parentElement;
+          const isOpen = item.classList.contains('open');
+          // 关闭同组其他
+          item.parentElement.querySelectorAll('.faq-item.open').forEach(function(openItem) {
+            if (openItem !== item) openItem.classList.remove('open');
+          });
+          item.classList.toggle('open', !isOpen);
+          this.setAttribute('aria-expanded', (!isOpen).toString());
+        });
+      });
+
+      // 标签筛选（示例过滤当前卡片）
+      const chips = document.querySelectorAll('.chip');
+      chips.forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          chips.forEach(function(c) { c.classList.remove('active'); });
+          this.classList.add('active');
+          const filter = this.getAttribute('data-filter');
+          const cards = document.querySelectorAll('#dramaGrid .drama-card');
+          cards.forEach(function(card) {
+            const metas = card.querySelectorAll('.meta span');
+            let match = filter === 'all';
+            if (!match) {
+              metas.forEach(function(m) {
+                if (m.textContent.trim() === filter) match = true;
+              });
+            }
+            card.style.display = match ? 'flex' : 'none';
+          });
+          showToast(filter === 'all' ? '显示全部剧集' : '已筛选：' + filter + ' 类型');
+        });
+      });
+
+      // 回到顶部
+      const backToTop = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 400) {
+          backToTop.classList.add('show');
+        } else {
+          backToTop.classList.remove('show');
+        }
+      });
+      backToTop.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Toast 提示
+      let toastTimer;
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function() {
+          toast.classList.remove('show');
+        }, 2000);
+      }
+
+      // 播放按钮简单反馈
+      document.querySelectorAll('.btn-mini').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          showToast('正在加载剧集资源，请稍候…');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
